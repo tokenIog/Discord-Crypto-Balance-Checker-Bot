@@ -1,0 +1,22 @@
+{   
+    "tokens":
+    [
+        {
+            "short_name": "USDC",
+            "address" : "ENTER YOUR ADDRESS HERE",
+            "cg_price" :  false
+        },
+        {
+            "short_name": "ATLAS",
+            "address" : "ENTER YOUR ADDRESS HERE",
+            "cg_price" :  true
+        },
+        {
+            "short_name": "POLIS",
+            "address" : "ENTER YOUR ADDRESS HERE",
+            "cg_price" :  true
+        }
+         
+        
+    ]
+}
